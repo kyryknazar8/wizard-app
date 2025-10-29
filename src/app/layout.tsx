@@ -3,7 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 import MuiProvider from "@/providers/MuiProvider";
-import EmotionRegistry from "@/styles/EmotionRegistry";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v13-appRouter";
+
 import { WizardExecutionProvider } from "@/contexts/WizardExecutionContext";
 import Header from "@/components/Header";
 
@@ -34,7 +35,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <EmotionRegistry>
+        <AppRouterCacheProvider>
           <ThemeModeProvider>
             <WizardExecutionProvider>
               <MuiProvider>
@@ -43,7 +44,7 @@ export default function RootLayout({
               </MuiProvider>
             </WizardExecutionProvider>
           </ThemeModeProvider>
-        </EmotionRegistry>
+        </AppRouterCacheProvider>
       </body>
     </html>
   );
