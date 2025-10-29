@@ -1,0 +1,151 @@
+[
+  {
+    "id": "1",
+    "name": "Send Welcome Email Sequence",
+    "description": "Automated workflow to send a series of welcome emails to new users",
+    "shortDescription": "Welcome email automation workflow",
+    "status": "active",
+    "createdAt": "2024-10-15T10:30:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Compose welcome email", "kind": "email" },
+      { "id": "step-2", "title": "Schedule follow-up", "kind": "schedule" },
+      { "id": "step-3", "title": "Track engagement via API", "kind": "api" }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Schedule Intro Meeting",
+    "description": "Guide user to book an intro meeting via calendar integration",
+    "shortDescription": "Intro meeting scheduler",
+    "status": "active",
+    "createdAt": "2024-11-02T09:00:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Collect availability", "kind": "form" },
+      { "id": "step-2", "title": "Send invite", "kind": "email" }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Post-Demo Follow-up",
+    "description": "Email sequence and CRM update after a product demo",
+    "shortDescription": "Follow-up after demo",
+    "status": "draft",
+    "createdAt": "2024-12-01T12:00:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Email recap", "kind": "email" },
+      { "id": "step-2", "title": "Create CRM task", "kind": "api" }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Onboarding Checklist",
+    "description": "Interactive checklist to onboard a new customer",
+    "shortDescription": "Customer onboarding",
+    "status": "active",
+    "createdAt": "2024-08-21T08:10:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Account setup", "kind": "form" },
+      { "id": "step-2", "title": "Schedule kickoff", "kind": "schedule" },
+      { "id": "step-3", "title": "Webhook notify team", "kind": "webhook" }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Billing Issue Resolver",
+    "description": "A guided flow to resolve common billing issues via API calls",
+    "shortDescription": "Resolve billing issues",
+    "status": "draft",
+    "createdAt": "2024-09-10T15:45:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Collect details", "kind": "form" },
+      { "id": "step-2", "title": "Query billing API", "kind": "api" },
+      { "id": "step-3", "title": "Email resolution", "kind": "email" }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "NPS Survey",
+    "description": "Trigger NPS survey and follow-up actions",
+    "shortDescription": "Collect NPS feedback",
+    "status": "active",
+    "createdAt": "2024-07-05T11:20:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Send survey", "kind": "email" },
+      { "id": "step-2", "title": "Webhook to analytics", "kind": "webhook" }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Churn Winback",
+    "description": "Automated winback sequence for churned users",
+    "shortDescription": "Winback campaign",
+    "status": "draft",
+    "createdAt": "2024-06-14T14:00:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Personalized email", "kind": "email" },
+      { "id": "step-2", "title": "Offer incentive", "kind": "custom" }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Feature Announcement",
+    "description": "Announce a new feature and collect interest",
+    "shortDescription": "New feature announcement",
+    "status": "active",
+    "createdAt": "2024-05-01T09:30:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Email blast", "kind": "email" },
+      { "id": "step-2", "title": "Collect signups", "kind": "form" }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Support Escalation",
+    "description": "Guide support agents through escalation process",
+    "shortDescription": "Escalation flow",
+    "status": "active",
+    "createdAt": "2024-04-18T16:00:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Check knowledge base", "kind": "custom" },
+      { "id": "step-2", "title": "Escalate via webhook", "kind": "webhook" }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Trial Expiry Nudges",
+    "description": "Sequence to convert trials before expiration",
+    "shortDescription": "Trial conversion",
+    "status": "draft",
+    "createdAt": "2024-03-25T10:00:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Reminder email", "kind": "email" },
+      { "id": "step-2", "title": "Schedule demo", "kind": "schedule" }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Data Import Assistant",
+    "description": "Assist users in importing CSV data and mapping fields",
+    "shortDescription": "CSV import wizard",
+    "status": "active",
+    "createdAt": "2024-02-10T13:15:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Upload CSV", "kind": "form" },
+      { "id": "step-2", "title": "Map fields", "kind": "custom" },
+      { "id": "step-3", "title": "Send to API", "kind": "api" }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "GDPR Data Request Handler",
+    "description": "Workflow to handle user GDPR data requests",
+    "shortDescription": "GDPR handler",
+    "status": "draft",
+    "createdAt": "2024-01-05T08:05:00Z",
+    "steps": [
+      { "id": "step-1", "title": "Verify identity", "kind": "form" },
+      { "id": "step-2", "title": "Fetch data via API", "kind": "api" },
+      { "id": "step-3", "title": "Send archive", "kind": "email" }
+    ]
+  }
+]

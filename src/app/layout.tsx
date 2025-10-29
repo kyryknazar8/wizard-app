@@ -2,6 +2,13 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
+import MuiProvider from "@/providers/MuiProvider";
+import EmotionRegistry from "@/styles/EmotionRegistry";
+import { WizardExecutionProvider } from "@/contexts/WizardExecutionContext";
+import Header from "@/components/Header";
+
+import { ThemeModeProvider } from "@/contexts/ThemeContext";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -27,7 +34,16 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <EmotionRegistry>
+          <ThemeModeProvider>
+            <WizardExecutionProvider>
+              <MuiProvider>
+                <Header />
+                {children}
+              </MuiProvider>
+            </WizardExecutionProvider>
+          </ThemeModeProvider>
+        </EmotionRegistry>
       </body>
     </html>
   );
