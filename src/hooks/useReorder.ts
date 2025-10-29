@@ -32,12 +32,12 @@ export default function useReorder(
           if (!saved.includes(s.id)) restored.push(s);
         });
 
-        setOrderedSteps(restored);
+        queueMicrotask(() => setOrderedSteps(restored));
       } else {
-        setOrderedSteps(steps);
+        queueMicrotask(() => setOrderedSteps(steps));
       }
     } catch {
-      setOrderedSteps(steps);
+      queueMicrotask(() => setOrderedSteps(steps));
     }
   }, [wizardId, steps]);
 
